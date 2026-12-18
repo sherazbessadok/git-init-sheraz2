@@ -1,0 +1,23 @@
+{
+  "name": "git-init-sheraz2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": { "start": "electron ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sherazbessadok/git-init-sheraz2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sherazbessadok/git-init-sheraz2/issues"
+  },
+  "homepage": "https://github.com/sherazbessadok/git-init-sheraz2#readme",
+  "devDependencies": {
+    "electron": "^45.8.2"
+  }
+}

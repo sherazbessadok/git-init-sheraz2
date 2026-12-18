@@ -4,7 +4,7 @@
     --bone: #efe6d8;
     --pink: #ff2e88;
     --violet: #8b5cf6;
-    --ash: #2a2236;
+    --ash: #000000;
 }
 
 * { box-sizing: border-box; }
@@ -51,7 +51,6 @@ h1 {
 .tabs button[aria-pressed="true"] { background: var(--bone); color: var(--night); }
 
 #buddy { display: block; width: 170px; height: 170px; margin: 0 auto; object-fit: contain; }
-#buddy.running { animation: flap 1.2s ease-in-out infinite; }
 @keyframes flap { 50% { transform: scaleX(0.8) translateY(-8px); } }
 
 #say { margin: 2px 0 10px; min-height: 1.4em; color: var(--pink); }
