@@ -53,3 +53,9 @@ function finish() {
   say.textContent = wasFocus ? "Session survived. 🖤 Go brood." : "Back to the grind.";
   render();
 }
+
+function toggle() {
+  if (timerId) stop();
+  else timerId = setInterval(tick, 1000);  // run tick() every second
+  render();
+}
