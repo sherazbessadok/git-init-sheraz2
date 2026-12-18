@@ -1,0 +1,15 @@
+:root {
+    --night: #000000;
+    --rest: #000000;
+    --bone: #efe6d8;
+    --pink: #ff2e88;
+    --violet: #8b5cf6;
+    --ash: #2a2236;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    
+}
