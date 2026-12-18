@@ -5,5 +5,10 @@ const MODES = {
 
 let mode = "focus";
 let secondsLeft = MODES[mode].minutes * 60;
-let timerId = null;   // null means paused
+let timerId = null; 
 let sessions = 0;
+
+const $ = (id) => document.getElementById(id);
+const buddy = $("buddy"), say = $("say"), time = $("time");
+const startBtn = $("startBtn"), resetBtn = $("resetBtn"), count = $("count");
+const focusTab = $("focusTab"), breakTab = $("breakTab");
