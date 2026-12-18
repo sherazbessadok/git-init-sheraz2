@@ -17,10 +17,7 @@ body {
     font-family: "Special Elite", "Courier New", monospace;
     color: var(--bone);
     background: #000000;
-    radial-gradient(circle, rgba(239,230,216,0.55) 1px, transparent 1.5px)0 0 / 90px 90px,
-     radial-gradient(circle, rgba(255, 46, 136, 0.5) 1px, transparent 1.5px) 45px 45px / 130px 130px,
-     var(--night);
-     transition: background-color 0.6s;
+    transition: background-color 0.6s;
 }
 body[data-mode="break"] { background-color: var(--rest); }
 
@@ -57,7 +54,7 @@ h1 {
 #buddy.running { animation: flap 1.2s ease-in-out infinite; }
 @keyframes flap { 50% { transform: scaleX(0.8) translateY(-8px); } }
 
-#say { margin: 2px 0 10px; min-heught: 1.4em; color: var(--pink); }
+#say { margin: 2px 0 10px; min-height: 1.4em; color: var(--pink); }
 #time { font-size: 4.4rem; margin: 0; letter-spacing: 3px; }
 
 .controls { display: flex; gap: 10px; justify-content: center; margin: 18px 0 14px; }
