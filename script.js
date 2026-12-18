@@ -59,3 +59,8 @@ function toggle() {
   else timerId = setInterval(tick, 1000);  // run tick() every second
   render();
 }
+
+startBtn.addEventListener("click", toggle);
+resetBtn.addEventListener("click", () => setMode(mode));
+focusTab.addEventListener("click", () => setMode("focus"));
+breakTab.addEventListener("click", () => setMode("break"));
