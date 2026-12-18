@@ -64,3 +64,6 @@ startBtn.addEventListener("click", toggle);
 resetBtn.addEventListener("click", () => setMode(mode));
 focusTab.addEventListener("click", () => setMode("focus"));
 breakTab.addEventListener("click", () => setMode("break"));
+
+buddy.src = MODES[mode].image;
+render(); 
