@@ -45,3 +45,11 @@ function tick() {
   if (secondsLeft <= 0) finish();
   else render();
 }
+
+function finish() {
+  const wasFocus = mode === "focus";
+  if (wasFocus) sessions++;
+  setMode(wasFocus ? "break" : "focus");
+  say.textContent = wasFocus ? "Session survived. 🖤 Go brood." : "Back to the grind.";
+  render();
+}
