@@ -5,16 +5,29 @@
     <meta charset="UTF-8">
     <!--tell how to scale-->
     <meta name="viewport" content="width=device-width, initial-scale=1>
-    <title>Study</title>
+    <title>Study Bat</title>
     <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Special+Elite&display=swap" rel ="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-mode="focus">
     <main>
-        <h1>Study</h1>
+        <h1>Study Bat</h1>
         <div class="tabs">
             <button id="focusTab" aria-pressed="true">Study</button>
             <button id="breakTab" aria-pressed="false">Brood</button>
         </div>
+
+        <img id="buddy" src="images/study.png" alt="">
+        <div id="say">Nobody's watching. Study.</div>
+        <p id="time">25:00</p>
+
+        <div class="controls">
+            <button id="startBtn">Start</button>
+            <button id="resetBtn">Reset</button>
+        </div>
+        <p id="count">Sessions survived: 0</p>
     </main>
+
+    <script src="script.js"></script>
 </body>
+</html>
