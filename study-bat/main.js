@@ -6,7 +6,7 @@ function createWindow() {
     width: 420,
     height: 720,
     title: "Study Bat",
-    icon: path.join(__dirname, "icon emily.ico")   // your icon
+    icon: path.join(__dirname, "icon emily.ico")  
   });
 
   win.on("page-title-updated", (event) => event.preventDefault());
